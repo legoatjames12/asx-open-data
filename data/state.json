@@ -4,7 +4,7 @@
   "back_to": "2021-11-01",
   "empty_weekdays": [],
   "stalls": {},
-  "through": "2026-11-28"
+  "through": "2026-11-29"
  },
  "feeds": {
   "accc": [
@@ -101,6 +101,7 @@
    "bc7fe72dbbc9",
    "c5b394daaa2f",
    "c8b93c1d69f8",
+   "4bf79de9b57f",
    "06493f82fccd",
    "07f6fa917ec7",
    "0ac2d51a8e6d",
@@ -114,7 +115,6 @@
    "3a2e11640712",
    "3bc28ac68d08",
    "45b4d1b0071e",
-   "4bf79de9b57f",
    "608b3781d080",
    "66fb8651f91d",
    "683aa664fad2",
@@ -131,6 +131,7 @@
    "9ed2cdcbd07c",
    "a5dad63c2803",
    "a639ea5d3e26",
+   "a6d98f7898c4",
    "adfc7de4952f",
    "ae3f1e64cc60",
    "b017280aeb7b",
