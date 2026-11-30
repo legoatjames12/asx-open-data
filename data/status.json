@@ -18,14 +18,14 @@
   "target_start": "2021-11-01",
   "through": "2026-11-29"
  },
- "day": "2026-11-29",
+ "day": "2026-11-30",
  "feeds": {
   "accc": {
    "note": "http 403"
   },
   "apra": {
    "listed": 10,
-   "newest": "2026-11-27T00:00:00Z"
+   "newest": "2026-11-29T23:00:00Z"
   },
   "arena": {
    "listed": 10,
@@ -41,7 +41,7 @@
   },
   "rba-speeches": {
    "listed": 1,
-   "newest": "2026-11-08T22:30:00Z"
+   "newest": "2026-11-30T02:20:00Z"
   },
   "takeovers-panel": {
    "listed": 10,
@@ -58,15 +58,15 @@
  },
  "short_positions": {
   "gave_up": [],
-  "newest": "20261123",
+  "newest": "20261124",
   "oldest": "20211001",
   "still_to_fetch": 0,
-  "stored": 1302,
+  "stored": 1303,
   "waiting_on": []
  },
  "us_treasury": {
   "files": 6,
   "newest_row": "11/27/2026"
  },
- "written_utc": "2026-11-29T13:11Z"
+ "written_utc": "2026-11-30T03:18Z"
 }
