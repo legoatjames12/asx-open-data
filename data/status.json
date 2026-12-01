@@ -18,7 +18,7 @@
   "target_start": "2021-11-01",
   "through": "2026-11-30"
  },
- "day": "2026-11-30",
+ "day": "2026-12-01",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -33,7 +33,7 @@
   },
   "prime-minister": {
    "listed": 50,
-   "newest": "2026-11-28T13:00:00Z"
+   "newest": "2026-11-30T13:00:00Z"
   },
   "rba-media-releases": {
    "listed": 1,
@@ -49,7 +49,7 @@
   },
   "treasurer": {
    "listed": 10,
-   "newest": "2026-11-30T03:20:27Z"
+   "newest": "2026-12-01T04:06:26Z"
   },
   "us-federal-reserve": {
    "listed": 20,
@@ -58,15 +58,15 @@
  },
  "short_positions": {
   "gave_up": [],
-  "newest": "20261124",
+  "newest": "20261125",
   "oldest": "20211001",
   "still_to_fetch": 0,
-  "stored": 1303,
+  "stored": 1304,
   "waiting_on": []
  },
  "us_treasury": {
   "files": 6,
-  "newest_row": "11/27/2026"
+  "newest_row": "11/30/2026"
  },
- "written_utc": "2026-11-30T15:11Z"
+ "written_utc": "2026-12-01T06:40Z"
 }
