@@ -11,14 +11,14 @@
  },
  "contracts": {
   "back_to": "2021-11-01",
-  "days_with_notices": 1433,
-  "newest_file": "2026-12-01.jsonl",
+  "days_with_notices": 1434,
+  "newest_file": "2026-12-02.jsonl",
   "notes": [],
   "skipped": [],
   "target_start": "2021-11-01",
-  "through": "2026-12-01"
+  "through": "2026-12-02"
  },
- "day": "2026-12-02",
+ "day": "2026-12-03",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -33,7 +33,7 @@
   },
   "prime-minister": {
    "listed": 50,
-   "newest": "2026-12-01T13:00:00Z"
+   "newest": "2026-12-02T13:00:00Z"
   },
   "rba-media-releases": {
    "listed": 1,
@@ -69,5 +69,5 @@
   "files": 6,
   "newest_row": "11/30/2026"
  },
- "written_utc": "2026-12-02T04:16Z"
+ "written_utc": "2026-12-03T04:49Z"
 }
