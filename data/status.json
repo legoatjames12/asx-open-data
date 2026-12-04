@@ -53,7 +53,7 @@
   },
   "us-federal-reserve": {
    "listed": 20,
-   "newest": "2026-12-01T21:00:00Z"
+   "newest": "2026-12-04T21:30:00Z"
   }
  },
  "short_positions": {
@@ -68,5 +68,5 @@
   "files": 6,
   "newest_row": "12/03/2026"
  },
- "written_utc": "2026-12-04T14:40Z"
+ "written_utc": "2026-12-04T22:25Z"
 }
