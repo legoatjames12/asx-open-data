@@ -16,7 +16,7 @@
   "notes": [],
   "skipped": [],
   "target_start": "2021-11-01",
-  "through": "2026-12-04"
+  "through": "2026-12-05"
  },
  "day": "2026-12-05",
  "feeds": {
@@ -68,5 +68,5 @@
   "files": 6,
   "newest_row": "12/03/2026"
  },
- "written_utc": "2026-12-05T04:12Z"
+ "written_utc": "2026-12-05T14:10Z"
 }
