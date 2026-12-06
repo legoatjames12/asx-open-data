@@ -16,7 +16,7 @@
   "notes": [],
   "skipped": [],
   "target_start": "2021-11-01",
-  "through": "2026-12-05"
+  "through": "2026-12-06"
  },
  "day": "2026-12-06",
  "feeds": {
@@ -33,7 +33,7 @@
   },
   "prime-minister": {
    "listed": 50,
-   "newest": "2026-12-03T13:00:00Z"
+   "newest": "2026-12-05T13:00:00Z"
   },
   "rba-media-releases": {
    "listed": 1,
@@ -68,5 +68,5 @@
   "files": 6,
   "newest_row": "12/03/2026"
  },
- "written_utc": "2026-12-06T03:50Z"
+ "written_utc": "2026-12-06T13:12Z"
 }
