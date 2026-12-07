@@ -11,12 +11,12 @@
  },
  "contracts": {
   "back_to": "2021-11-01",
-  "days_with_notices": 1436,
-  "newest_file": "2026-12-04.jsonl",
+  "days_with_notices": 1437,
+  "newest_file": "2026-12-07.jsonl",
   "notes": [],
   "skipped": [],
   "target_start": "2021-11-01",
-  "through": "2026-12-06"
+  "through": "2026-12-07"
  },
  "day": "2026-12-07",
  "feeds": {
@@ -68,5 +68,5 @@
   "files": 6,
   "newest_row": "12/03/2026"
  },
- "written_utc": "2026-12-07T03:17Z"
+ "written_utc": "2026-12-07T15:00Z"
 }
