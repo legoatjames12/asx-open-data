@@ -18,7 +18,7 @@
   "target_start": "2021-11-01",
   "through": "2026-12-06"
  },
- "day": "2026-12-06",
+ "day": "2026-12-07",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -58,15 +58,15 @@
  },
  "short_positions": {
   "gave_up": [],
-  "newest": "20261130",
+  "newest": "20261201",
   "oldest": "20211001",
   "still_to_fetch": 0,
-  "stored": 1307,
+  "stored": 1308,
   "waiting_on": []
  },
  "us_treasury": {
   "files": 6,
   "newest_row": "12/03/2026"
  },
- "written_utc": "2026-12-06T13:12Z"
+ "written_utc": "2026-12-07T03:17Z"
 }
