@@ -18,7 +18,7 @@
   "target_start": "2021-11-01",
   "through": "2026-12-07"
  },
- "day": "2026-12-07",
+ "day": "2026-12-08",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -37,7 +37,7 @@
   },
   "rba-media-releases": {
    "listed": 1,
-   "newest": "2026-11-05T23:45:00Z"
+   "newest": "2026-12-08T04:30:00Z"
   },
   "rba-speeches": {
    "listed": 1,
@@ -49,7 +49,7 @@
   },
   "treasurer": {
    "listed": 10,
-   "newest": "2026-12-06T02:13:18Z"
+   "newest": "2026-12-08T03:47:49Z"
   },
   "us-federal-reserve": {
    "listed": 20,
@@ -66,7 +66,7 @@
  },
  "us_treasury": {
   "files": 6,
-  "newest_row": "12/03/2026"
+  "newest_row": "12/07/2026"
  },
- "written_utc": "2026-12-07T15:00Z"
+ "written_utc": "2026-12-08T04:13Z"
 }
