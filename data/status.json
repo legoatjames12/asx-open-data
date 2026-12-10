@@ -11,12 +11,12 @@
  },
  "contracts": {
   "back_to": "2021-11-01",
-  "days_with_notices": 1439,
-  "newest_file": "2026-12-09.jsonl",
+  "days_with_notices": 1440,
+  "newest_file": "2026-12-10.jsonl",
   "notes": [],
   "skipped": [],
   "target_start": "2021-11-01",
-  "through": "2026-12-09"
+  "through": "2026-12-10"
  },
  "day": "2026-12-10",
  "feeds": {
@@ -49,11 +49,11 @@
   },
   "treasurer": {
    "listed": 10,
-   "newest": "2026-12-10T04:24:24Z"
+   "newest": "2026-12-10T22:08:27Z"
   },
   "us-federal-reserve": {
    "listed": 20,
-   "newest": "2026-12-09T19:00:00Z"
+   "newest": "2026-12-10T16:45:00Z"
   }
  },
  "short_positions": {
@@ -66,7 +66,7 @@
  },
  "us_treasury": {
   "files": 6,
-  "newest_row": "12/09/2026"
+  "newest_row": "12/10/2026"
  },
- "written_utc": "2026-12-10T06:44Z"
+ "written_utc": "2026-12-10T23:57Z"
 }
