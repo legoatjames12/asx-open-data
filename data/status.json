@@ -18,14 +18,14 @@
   "target_start": "2021-11-01",
   "through": "2026-12-09"
  },
- "day": "2026-12-09",
+ "day": "2026-12-10",
  "feeds": {
   "accc": {
    "note": "http 403"
   },
   "apra": {
    "listed": 10,
-   "newest": "2026-12-09T00:00:00Z"
+   "newest": "2026-12-10T00:00:00Z"
   },
   "arena": {
    "listed": 10,
@@ -33,11 +33,11 @@
   },
   "prime-minister": {
    "listed": 50,
-   "newest": "2026-12-05T13:00:00Z"
+   "newest": "2026-12-09T13:00:00Z"
   },
   "rba-media-releases": {
    "listed": 1,
-   "newest": "2026-12-09T01:30:00Z"
+   "newest": "2026-12-10T05:45:00Z"
   },
   "rba-speeches": {
    "listed": 1,
@@ -49,24 +49,24 @@
   },
   "treasurer": {
    "listed": 10,
-   "newest": "2026-12-08T03:47:49Z"
+   "newest": "2026-12-10T04:24:24Z"
   },
   "us-federal-reserve": {
    "listed": 20,
-   "newest": "2026-12-04T21:30:00Z"
+   "newest": "2026-12-09T19:00:00Z"
   }
  },
  "short_positions": {
   "gave_up": [],
-  "newest": "20261201",
+  "newest": "20261204",
   "oldest": "20211001",
   "still_to_fetch": 0,
-  "stored": 1308,
+  "stored": 1311,
   "waiting_on": []
  },
  "us_treasury": {
   "files": 6,
-  "newest_row": "12/08/2026"
+  "newest_row": "12/09/2026"
  },
- "written_utc": "2026-12-09T16:22Z"
+ "written_utc": "2026-12-10T06:44Z"
 }
