@@ -18,7 +18,7 @@
   "target_start": "2021-11-01",
   "through": "2026-12-11"
  },
- "day": "2026-12-11",
+ "day": "2026-12-12",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -53,7 +53,7 @@
   },
   "us-federal-reserve": {
    "listed": 20,
-   "newest": "2026-12-10T16:45:00Z"
+   "newest": "2026-12-11T16:00:00Z"
   }
  },
  "short_positions": {
@@ -66,7 +66,7 @@
  },
  "us_treasury": {
   "files": 6,
-  "newest_row": "12/10/2026"
+  "newest_row": "12/11/2026"
  },
- "written_utc": "2026-12-11T14:51Z"
+ "written_utc": "2026-12-12T07:35Z"
 }
