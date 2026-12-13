@@ -16,9 +16,9 @@
   "notes": [],
   "skipped": [],
   "target_start": "2021-11-01",
-  "through": "2026-12-12"
+  "through": "2026-12-13"
  },
- "day": "2026-12-12",
+ "day": "2026-12-13",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -33,7 +33,7 @@
   },
   "prime-minister": {
    "listed": 50,
-   "newest": "2026-12-10T13:00:00Z"
+   "newest": "2026-12-12T13:00:00Z"
   },
   "rba-media-releases": {
    "listed": 1,
@@ -68,5 +68,5 @@
   "files": 6,
   "newest_row": "12/11/2026"
  },
- "written_utc": "2026-12-12T23:57Z"
+ "written_utc": "2026-12-13T13:08Z"
 }
