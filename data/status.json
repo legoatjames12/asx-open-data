@@ -11,12 +11,12 @@
  },
  "contracts": {
   "back_to": "2021-11-01",
-  "days_with_notices": 1441,
-  "newest_file": "2026-12-11.jsonl",
+  "days_with_notices": 1442,
+  "newest_file": "2026-12-14.jsonl",
   "notes": [],
   "skipped": [],
   "target_start": "2021-11-01",
-  "through": "2026-12-13"
+  "through": "2026-12-14"
  },
  "day": "2026-12-14",
  "feeds": {
@@ -66,7 +66,7 @@
  },
  "us_treasury": {
   "files": 6,
-  "newest_row": "12/11/2026"
+  "newest_row": "12/14/2026"
  },
- "written_utc": "2026-12-14T04:57Z"
+ "written_utc": "2026-12-14T22:16Z"
 }
