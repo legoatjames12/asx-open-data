@@ -11,21 +11,21 @@
  },
  "contracts": {
   "back_to": "2021-11-01",
-  "days_with_notices": 1442,
-  "newest_file": "2026-12-14.jsonl",
+  "days_with_notices": 1443,
+  "newest_file": "2026-12-15.jsonl",
   "notes": [],
   "skipped": [],
   "target_start": "2021-11-01",
-  "through": "2026-12-14"
+  "through": "2026-12-15"
  },
- "day": "2026-12-14",
+ "day": "2026-12-15",
  "feeds": {
   "accc": {
    "note": "http 403"
   },
   "apra": {
    "listed": 10,
-   "newest": "2026-12-14T02:55:11Z"
+   "newest": "2026-12-14T23:00:00Z"
   },
   "arena": {
    "listed": 10,
@@ -33,7 +33,7 @@
   },
   "prime-minister": {
    "listed": 50,
-   "newest": "2026-12-13T13:00:00Z"
+   "newest": "2026-12-14T13:00:00Z"
   },
   "rba-media-releases": {
    "listed": 1,
@@ -41,15 +41,15 @@
   },
   "rba-speeches": {
    "listed": 1,
-   "newest": "2026-11-30T02:20:00Z"
+   "newest": "2026-12-14T22:30:00Z"
   },
   "takeovers-panel": {
    "listed": 10,
-   "newest": "2026-12-08T07:09:44Z"
+   "newest": "2026-12-15T04:16:00Z"
   },
   "treasurer": {
    "listed": 10,
-   "newest": "2026-12-10T22:08:27Z"
+   "newest": "2026-12-15T03:58:48Z"
   },
   "us-federal-reserve": {
    "listed": 20,
@@ -68,5 +68,5 @@
   "files": 6,
   "newest_row": "12/14/2026"
  },
- "written_utc": "2026-12-14T22:16Z"
+ "written_utc": "2026-12-15T16:39Z"
 }
