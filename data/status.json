@@ -5,18 +5,18 @@
    "request_form": 1
   },
   "labour-force": {
-   "lines": 3573,
+   "lines": 3611,
    "request_form": 1
   }
  },
  "contracts": {
   "back_to": "2021-11-01",
-  "days_with_notices": 1444,
-  "newest_file": "2026-12-16.jsonl",
+  "days_with_notices": 1445,
+  "newest_file": "2026-12-17.jsonl",
   "notes": [],
   "skipped": [],
   "target_start": "2021-11-01",
-  "through": "2026-12-16"
+  "through": "2026-12-17"
  },
  "day": "2026-12-17",
  "feeds": {
@@ -68,5 +68,5 @@
   "files": 6,
   "newest_row": "12/16/2026"
  },
- "written_utc": "2026-12-17T00:51Z"
+ "written_utc": "2026-12-17T14:10Z"
 }
