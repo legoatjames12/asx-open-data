@@ -18,7 +18,7 @@
   "target_start": "2021-11-01",
   "through": "2026-12-17"
  },
- "day": "2026-12-17",
+ "day": "2026-12-18",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -33,7 +33,7 @@
   },
   "prime-minister": {
    "listed": 50,
-   "newest": "2026-12-14T13:00:00Z"
+   "newest": "2026-12-17T13:00:00Z"
   },
   "rba-media-releases": {
    "listed": 1,
@@ -45,7 +45,7 @@
   },
   "takeovers-panel": {
    "listed": 10,
-   "newest": "2026-12-15T04:16:00Z"
+   "newest": "2026-12-18T00:21:15Z"
   },
   "treasurer": {
    "listed": 10,
@@ -68,5 +68,5 @@
   "files": 6,
   "newest_row": "12/17/2026"
  },
- "written_utc": "2026-12-17T23:30Z"
+ "written_utc": "2026-12-18T05:01Z"
 }
