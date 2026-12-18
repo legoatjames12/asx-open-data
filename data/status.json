@@ -58,15 +58,15 @@
  },
  "short_positions": {
   "gave_up": [],
-  "newest": "20261211",
+  "newest": "20261214",
   "oldest": "20211001",
   "still_to_fetch": 0,
-  "stored": 1316,
+  "stored": 1317,
   "waiting_on": []
  },
  "us_treasury": {
   "files": 6,
-  "newest_row": "12/17/2026"
+  "newest_row": "12/18/2026"
  },
- "written_utc": "2026-12-18T17:37Z"
+ "written_utc": "2026-12-18T21:50Z"
 }
