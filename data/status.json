@@ -24,8 +24,7 @@
    "note": "http 403"
   },
   "apra": {
-   "listed": 10,
-   "newest": "2026-12-16T03:07:34Z"
+   "note": "skipped: robots.txt could not be read (http 503)"
   },
   "arena": {
    "listed": 10,
@@ -68,5 +67,5 @@
   "files": 6,
   "newest_row": "12/18/2026"
  },
- "written_utc": "2026-12-19T01:09Z"
+ "written_utc": "2026-12-19T07:43Z"
 }
