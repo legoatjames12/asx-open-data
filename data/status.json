@@ -18,7 +18,7 @@
   "target_start": "2021-11-01",
   "through": "2026-12-18"
  },
- "day": "2026-12-18",
+ "day": "2026-12-19",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -68,5 +68,5 @@
   "files": 6,
   "newest_row": "12/18/2026"
  },
- "written_utc": "2026-12-18T21:50Z"
+ "written_utc": "2026-12-19T01:09Z"
 }
