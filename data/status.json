@@ -18,7 +18,7 @@
   "target_start": "2021-11-01",
   "through": "2026-12-20"
  },
- "day": "2026-12-20",
+ "day": "2026-12-21",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -45,11 +45,11 @@
   },
   "takeovers-panel": {
    "listed": 10,
-   "newest": "2026-12-18T00:21:15Z"
+   "newest": "2026-12-20T23:50:14Z"
   },
   "treasurer": {
    "listed": 10,
-   "newest": "2026-12-17T00:08:26Z"
+   "newest": "2026-12-21T00:38:29Z"
   },
   "us-federal-reserve": {
    "listed": 20,
@@ -68,5 +68,5 @@
   "files": 6,
   "newest_row": "12/18/2026"
  },
- "written_utc": "2026-12-20T17:09Z"
+ "written_utc": "2026-12-21T01:05Z"
 }
