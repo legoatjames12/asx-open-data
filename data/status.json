@@ -18,7 +18,7 @@
   "target_start": "2021-11-01",
   "through": "2026-12-21"
  },
- "day": "2026-12-21",
+ "day": "2026-12-22",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -53,20 +53,20 @@
   },
   "us-federal-reserve": {
    "listed": 20,
-   "newest": "2026-12-17T20:30:00Z"
+   "newest": "2026-12-21T21:00:00Z"
   }
  },
  "short_positions": {
   "gave_up": [],
-  "newest": "20261214",
+  "newest": "20261215",
   "oldest": "20211001",
   "still_to_fetch": 0,
-  "stored": 1317,
+  "stored": 1318,
   "waiting_on": []
  },
  "us_treasury": {
   "files": 6,
-  "newest_row": "12/18/2026"
+  "newest_row": "12/21/2026"
  },
- "written_utc": "2026-12-21T17:49Z"
+ "written_utc": "2026-12-22T00:22Z"
 }
