@@ -1,12 +1,10 @@
 {
  "abs": {
   "consumer-price-index": {
-   "lines": 6933,
-   "request_form": 1
+   "note": "no form of the request returned data: http 503, 503, 503"
   },
   "labour-force": {
-   "lines": 3611,
-   "request_form": 1
+   "note": "no form of the request returned data: http 503, 503, 503"
   }
  },
  "contracts": {
@@ -18,7 +16,7 @@
   "target_start": "2021-11-01",
   "through": "2026-12-23"
  },
- "day": "2026-12-23",
+ "day": "2026-12-24",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -49,7 +47,7 @@
   },
   "treasurer": {
    "listed": 10,
-   "newest": "2026-12-21T00:38:29Z"
+   "newest": "2026-12-23T22:10:21Z"
   },
   "us-federal-reserve": {
    "listed": 20,
@@ -68,5 +66,5 @@
   "files": 6,
   "newest_row": "12/23/2026"
  },
- "written_utc": "2026-12-23T21:52Z"
+ "written_utc": "2026-12-24T02:23Z"
 }
