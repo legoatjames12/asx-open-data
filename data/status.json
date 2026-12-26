@@ -14,7 +14,7 @@
   "notes": [],
   "skipped": [],
   "target_start": "2021-11-01",
-  "through": "2026-12-25"
+  "through": "2026-12-26"
  },
  "day": "2026-12-26",
  "feeds": {
@@ -22,10 +22,12 @@
    "note": "http 403"
   },
   "apra": {
-   "note": "skipped: robots.txt could not be read (http 503)"
+   "listed": 10,
+   "newest": "2026-12-16T03:07:34Z"
   },
   "arena": {
-   "note": "http 403"
+   "listed": 10,
+   "newest": "2026-12-15T22:00:50Z"
   },
   "prime-minister": {
    "listed": 50,
@@ -64,5 +66,5 @@
   "files": 6,
   "newest_row": "12/24/2026"
  },
- "written_utc": "2026-12-26T09:42Z"
+ "written_utc": "2026-12-26T16:13Z"
 }
