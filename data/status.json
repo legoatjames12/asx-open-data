@@ -22,12 +22,10 @@
    "note": "http 403"
   },
   "apra": {
-   "listed": 10,
-   "newest": "2026-12-16T03:07:34Z"
+   "note": "skipped: robots.txt could not be read (http 503)"
   },
   "arena": {
-   "listed": 10,
-   "newest": "2026-12-15T22:00:50Z"
+   "note": "http 403"
   },
   "prime-minister": {
    "listed": 50,
@@ -56,15 +54,15 @@
  },
  "short_positions": {
   "gave_up": [],
-  "newest": "20261217",
+  "newest": "20261218",
   "oldest": "20211001",
   "still_to_fetch": 0,
-  "stored": 1320,
+  "stored": 1321,
   "waiting_on": []
  },
  "us_treasury": {
   "files": 6,
   "newest_row": "12/24/2026"
  },
- "written_utc": "2026-12-26T02:52Z"
+ "written_utc": "2026-12-26T09:42Z"
 }
