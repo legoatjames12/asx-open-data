@@ -16,7 +16,7 @@
   "target_start": "2021-11-01",
   "through": "2026-12-27"
  },
- "day": "2026-12-27",
+ "day": "2026-12-28",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -26,7 +26,8 @@
    "newest": "2026-12-16T03:07:34Z"
   },
   "arena": {
-   "note": "http 403"
+   "listed": 10,
+   "newest": "2026-12-15T22:00:50Z"
   },
   "prime-minister": {
    "listed": 50,
@@ -65,5 +66,5 @@
   "files": 6,
   "newest_row": "12/24/2026"
  },
- "written_utc": "2026-12-27T23:40Z"
+ "written_utc": "2026-12-28T05:57Z"
 }
