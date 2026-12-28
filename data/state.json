@@ -3,10 +3,11 @@
  "contracts": {
   "back_to": "2021-11-01",
   "empty_weekdays": [
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-28"
   ],
   "stalls": {},
-  "through": "2026-12-27"
+  "through": "2026-12-28"
  },
  "feeds": {
   "accc": [
