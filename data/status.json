@@ -14,7 +14,7 @@
   "notes": [],
   "skipped": [],
   "target_start": "2021-11-01",
-  "through": "2026-12-29"
+  "through": "2026-12-30"
  },
  "day": "2026-12-30",
  "feeds": {
@@ -51,7 +51,7 @@
   },
   "us-federal-reserve": {
    "listed": 20,
-   "newest": "2026-12-29T19:00:00Z"
+   "newest": "2026-12-30T19:00:00Z"
   }
  },
  "short_positions": {
@@ -66,5 +66,5 @@
   "files": 6,
   "newest_row": "12/29/2026"
  },
- "written_utc": "2026-12-30T03:26Z"
+ "written_utc": "2026-12-30T19:23Z"
 }
