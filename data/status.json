@@ -16,7 +16,7 @@
   "target_start": "2021-11-01",
   "through": "2026-12-31"
  },
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "feeds": {
   "accc": {
    "note": "http 403"
@@ -63,8 +63,9 @@
   "waiting_on": []
  },
  "us_treasury": {
+  "2027": "http 404",
   "files": 6,
-  "newest_row": "12/31/2026"
+  "newest_row": null
  },
- "written_utc": "2026-12-31T22:36Z"
+ "written_utc": "2027-01-01T03:42Z"
 }
